@@ -1,0 +1,13 @@
+{
+  "name": "services-shared",
+  "version": "1.0.0",
+  "description": "Shared utilities and types for Services app",
+  "main": "index.ts",
+  "types": "index.ts",
+  "files": [
+    "types.ts",
+    "constants.ts",
+    "utils.ts",
+    "index.ts"
+  ]
+}

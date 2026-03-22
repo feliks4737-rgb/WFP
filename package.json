@@ -1,0 +1,25 @@
+{
+  "name": "services-app",
+  "version": "1.0.0",
+  "description": "Multi-platform services catalog app with AI chat support",
+  "private": true,
+  "workspaces": [
+    "mobile",
+    "backend",
+    "admin",
+    "shared"
+  ],
+  "scripts": {
+    "setup": "yarn install && yarn build:shared",
+    "build:shared": "cd shared && yarn build",
+    "dev:backend": "cd backend && yarn dev",
+    "dev:admin": "cd admin && yarn start",
+    "start:mobile": "cd mobile && yarn start",
+    "build:mobile": "cd mobile && yarn build",
+    "test": "yarn workspaces run test"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "yarn": ">=1.22.0"
+  }
+}
